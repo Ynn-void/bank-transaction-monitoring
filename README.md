@@ -77,7 +77,7 @@ The rules caught 21 of 27 suspicious transactions. The 6 missed ones belong to t
 
 - [x] Generate synthetic transactions
 - [x] SQL analysis (4 queries)
-- [x] Alerts table with 3 rules
+- [ ] Alerts table with 3 rules
 - [ ] New rule: impossible travel (two cities in less than 30 minutes)
 - [ ] Analysis and charts with pandas
 - [ ] Use a sample of the PaySim public dataset
